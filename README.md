@@ -2684,7 +2684,7 @@ Skills and learning areas include:
 Explore the complete development projects, learning repositories, and technical resources:
 
 **GitHub:**  
-https://github.com/smbashadev
+https://github.com/smbasha-fsdev
 
 ## LinkedIn
 
@@ -2693,12 +2693,6 @@ Connect for professional updates, technical learning, projects, certifications, 
 **LinkedIn:**  
 https://www.linkedin.com/in/shaikbasha-dev/
 
-## Portfolio
-
-Explore the developer portfolio:
-
-**Portfolio:**  
-https://shaikbasha-dev.github.io/Developer-Portfolio-Project/
 
 ## Email
 
